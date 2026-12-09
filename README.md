@@ -1,4 +1,4 @@
-<p allign="center"><i>Basic DNI (proshippers, AI users, etc)... DNI. <b>If you do not know me, please do not cuddle me. Booping and sitting by me is fine, though! Thanks.<b></i></p>
+> <p allign="center"><i>Basic DNI (proshippers, AI users, etc)... DNI. <b>If you do not know me, please do not cuddle me. Booping and sitting by me is fine, though! Thanks.<b></i></p>
 <br> 
  <p align="center">
 <img src="https://file.garden/Z2zxOAocHECBs1sP/Leon%20Gif.gif" height="200px">
