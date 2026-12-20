@@ -9,8 +9,11 @@
 
 
 
-<h3 align="center" style="margin-bottom: 0px;"><b>Cassidy / Avatar Name (ex; Leon, Nero, Heisenberg, Zoro, Hay/Haymitch)</b></h3>
-<h4 align="center" style="margin-top: 0px;">He/Him ☆ 19 (July 6) ☆ Sys / Plural</h4>
+<h3 align="center">
+  <b>Cassidy / Avatar Name (ex; Leon, Nero, Heisenberg, Zoro, Hay/Haymitch)</b>
+  <br>
+  <sub>He/Him ☆ 19 (July 6) ☆ Sys / Plural</sub>
+</h3>
 
  </p>
   
