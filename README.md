@@ -10,7 +10,7 @@
 
 
 <h3 align="center">
-  <b>Cassidy / Avatar Name (ex; Leon, Nero, Heisenberg, Zoro, Hay/Haymitch)</b>
+  <b>Cassidy / Character Avatar Name (ex; Leon, Nero, Heisenberg, Zoro, Hay/Haymitch)</b>
   <br>
   <sub><u>He/Him ☆ 19 (July 6) ☆ Sys / Plural</u></sub>
 </h3>
@@ -40,3 +40,6 @@
   <a href="https://artfight.net/~deadeyecassidy">Artfight</a> ☆
  </p>
  
+<p align="center">
+  <img src="https://64.media.tumblr.com/74caf9569ebc554951e3f6ce9650354f/873ce0338f269cd0-9a/s1280x1920/841d57e43a8ab021a66e40b48b04be6c93b66508.gifv" width="500">
+</p>
