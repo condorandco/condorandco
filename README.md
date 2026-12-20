@@ -15,6 +15,10 @@
   <sub>He/Him ☆ 19 (July 6) ☆ Sys / Plural</sub>
 </h3>
 
+<p align="center">
+  <img src="https://64.media.tumblr.com/74caf9569ebc554951e3f6ce9650354f/873ce0338f269cd0-9a/s1280x1920/841d57e43a8ab021a66e40b48b04be6c93b66508.gifv" width="400">
+</p>
+
  </p>
   
 <p align="center"> <i>I tend to be off-tab, but always feel free to whisper!! :] (It also helps when I crash lol)</p> 
@@ -22,6 +26,9 @@
  <p align="center">I am an OSDD system, many of us make avatars. Many are fictives, so please be respectful of that, Just interact how you normally would! Some avatars are just normal characters, some are fictives, but we don't typically diclose which is which, sorry. You can always call me/us by the name of the character we're "cosplaying" too.</p>
  <p align="center"> I am an artist, and I do take commissions sometimes. They're closed right now, but feel free DM me on any social abt it (especially Toyhouse and Tiktok). I don't draw ponies very much, I specialize in anthros and humanoids, but I can always try!</i></p>
  
+<p align="center">
+  <img src="https://64.media.tumblr.com/74caf9569ebc554951e3f6ce9650354f/873ce0338f269cd0-9a/s1280x1920/841d57e43a8ab021a66e40b48b04be6c93b66508.gifv" width="400">
+</p>
 
 </p>
  <p align="center">
