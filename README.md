@@ -12,7 +12,7 @@
 <h3 align="center">
   <b>Cassidy / Character Avatar Name (ex; Leon, Nero, Heisenberg, Zoro, Hay/Haymitch)</b>
   <br>
-  <sub><u>He/Him ☆ 19 (July 6) ☆ Sys / Plural</u></sub>
+  <span class="underline"><sub>He/Him ☆ 19 (July 6) ☆ Sys / Plural</sub></span>
 </h3>
 
 <p align="center">
