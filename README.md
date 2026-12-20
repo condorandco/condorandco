@@ -22,7 +22,7 @@
  </p>
   
 <p align="center"> <i>I tend to be off-tab, but always feel free to whisper!! :] (It also helps when I crash lol)</p> 
- <p align="center">I am often with a friend or with my bf (<a href="https://github.com/Str82Hail">Str82Hail</a>, who is often matching with me), whether I'm with them or not doesn't matter, you can always interact!</p>
+ <p align="center">I am often with a friend or with my bf (<a href="https://github.com/Str82Hail">Str82Hail</a>, who is often matching with me, though sometimes we are completely different fandoms), whether I'm with them or not doesn't matter, you can always interact!</p>
  <p align="center">I am an OSDD system, many of us make avatars. Many are fictives, so please be respectful of that, Just interact how you normally would! Some avatars are just normal characters, some are fictives, but we don't typically diclose which is which, sorry. You can always call me/us by the name of the character we're "cosplaying" too.</p>
  <p align="center"> I am an artist, and I do take commissions sometimes. They're closed right now, but feel free DM me on any social abt it (especially Toyhouse and Tiktok). I don't draw ponies very much, I specialize in anthros and humanoids, but I can always try!</i></p>
  
